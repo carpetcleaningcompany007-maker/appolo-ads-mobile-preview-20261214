@@ -1,0 +1,12 @@
+/* Small readability improvements; retain the established page and hero design. */
+.gallery-anchor{display:block;scroll-margin-top:95px}
+#process .video-feature video{object-fit:contain;background:#062f4c}
+@media(max-width:640px){
+ .section:not(.blue) .section-heading>p:last-child:not(.kicker){line-height:1.85;color:#425e72}
+ .section:not(.blue) .section-heading h2{font-weight:700}
+ .section .kicker{font-weight:600;letter-spacing:.1em}
+ .steps article p,.premium-grid article p{line-height:1.8}
+ #process .video-feature video{aspect-ratio:1/1}
+ .table-note,.media-credit{line-height:1.7}
+ .gallery-anchor{scroll-margin-top:90px}
+}
